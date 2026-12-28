@@ -32,48 +32,56 @@ Hip Rotation (Left) | 1 | 30
 
 ## Week 1
 
-Day | Skill | Exercise | Sets | Reps | Rest
-:---:|---|---|:---:|:---:|:---:
-**1** | — | Rest | — | — | —
-**2** | Beat Swing | Inverted Row | 3 | 1–2 RIR | 5–6 min
-**3** | Handstand | Dip | 3 | 1–2 RIR | 5–6 min
-**4** | Jump Rope | Pistol Squat | 3 | 1–2 RIR | 5–6 min
-**5** | Beat Swing | Pull-up | 3 | 1–2 RIR | 5–6 min
-**6** | Handstand | Pike Push-up | 3 | 1–2 RIR | 5–6 min
-**7** | Jump Rope | Nordic Hamstring Curl | 3 | 1–2 RIR | 5–6 min
+- For the main exercise, perform 3 sets at 1–2 RIR, with 5–6 min rest.
+
+Day | Skill | Exercise
+:---:|---|---
+**1** | — | Rest
+**2** | Beat Swing | Inverted Row
+**3** | Handstand | Dip
+**4** | Jump Rope | Pistol Squat
+**5** | Beat Swing | Pull-up
+**6** | Handstand | Pike Push-up
+**7** | Jump Rope | Nordic Hamstring Curl
 
 ## Week 2
 
-Day | Skill | Exercise | Sets | Reps | Rest
-:---:|---|---|:---:|:---:|:---:
-**8** | — | Rest | — | — | —
-**9** | Beat Swing | Inverted Row | 5 | 1–2 RIR | 5–6 min
-**10** | Handstand | Dip | 5 | 1–2 RIR | 5–6 min
-**11** | Jump Rope | Pistol Squat | 5 | 1–2 RIR | 5–6 min
-**12** | Beat Swing | Pull-up | 5 | 1–2 RIR | 5–6 min
-**13** | Handstand | Pike Push-up | 5 | 1–2 RIR | 5–6 min
-**14** | Jump Rope | Nordic Hamstring Curl | 5 | 1–2 RIR | 5–6 min
+- For the main exercise, perform 5 sets at 1–2 RIR, with 5–6 min rest.
+
+Day | Skill | Exercise
+:---:|---|---
+**8** | — | Rest
+**9** | Beat Swing | Inverted Row
+**10** | Handstand | Dip
+**11** | Jump Rope | Pistol Squat
+**12** | Beat Swing | Pull-up
+**13** | Handstand | Pike Push-up
+**14** | Jump Rope | Nordic Hamstring Curl
 
 ## Week 3
 
-Day | Skill | Exercise | Sets | Reps | Rest
-:---:|---|---|:---:|:---:|:---:
-**15** | — | Rest | — | — | —
-**16** | Beat Swing | Inverted Row | 3 | 1–2 RIR | 5–6 min
-**17** | Handstand | Dip | 3 | 1–2 RIR | 5–6 min
-**18** | Jump Rope | Pistol Squat | 3 | 1–2 RIR | 5–6 min
-**19** | Beat Swing | Pull-up | 3 | 1–2 RIR | 5–6 min
-**20** | Handstand | Pike Push-up | 3 | 1–2 RIR | 5–6 min
-**21** | Jump Rope | Nordic Hamstring Curl | 3 | 1–2 RIR | 5–6 min
+- For the main exercise, perform 3 sets at 1–2 RIR, with 5–6 min rest.
+
+Day | Skill | Exercise
+:---:|---|---
+**15** | — | Rest
+**16** | Beat Swing | Inverted Row
+**17** | Handstand | Dip
+**18** | Jump Rope | Pistol Squat
+**19** | Beat Swing | Pull-up
+**20** | Handstand | Pike Push-up
+**21** | Jump Rope | Nordic Hamstring Curl
 
 ## Week 4
 
-Day | Skill | Exercise | Sets | Reps | Rest
-:---:|---|---|:---:|:---:|:---:
-**22** | — | Rest | — | — | —
-**23** | Beat Swing | Inverted Row | 1 | 1–2 RIR | —
-**24** | Handstand | Dip | 1 | 1–2 RIR | —
-**25** | Jump Rope | Pistol Squat | 1 | 1–2 RIR | —
-**26** | Beat Swing | Pull-up | 1 | 1–2 RIR | —
-**27** | Handstand | Pike Push-up | 1 | 1–2 RIR | —
-**28** | Jump Rope | Nordic Hamstring Curl | 1 | 1–2 RIR | —
+- For the main exercise, perform only 1 set at 1–2 RIR.
+
+Day | Skill | Exercise
+:---:|---|---
+**22** | — | Rest
+**23** | Beat Swing | Inverted Row
+**24** | Handstand | Dip
+**25** | Jump Rope | Pistol Squat
+**26** | Beat Swing | Pull-up
+**27** | Handstand | Pike Push-up
+**28** | Jump Rope | Nordic Hamstring Curl
