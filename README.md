@@ -3,7 +3,7 @@
 - A 28-day training program that always begins the day after the night of the New Moon.
 - All exercises must be performed at maximum speed, without compromising correct execution.
 - At the end of your daily workout, dedicate 10–12 minutes to honing your skills.
-- A daily session, which includes a warm-up and skills practice, lasts up to 45 minutes.
+- A daily session, which includes a warm-up, the main exercise, and skills practice, lasts up to 45 minutes.
 
 ## Warm-ups
 
