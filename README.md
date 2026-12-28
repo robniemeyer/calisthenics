@@ -1,9 +1,10 @@
 # Minimalist Calisthenics Workout
 
 - A 28-day training program that always begins the day after the night of the New Moon.
-- All exercises must be performed at maximum concentric speed with a controlled eccentric, without compromising proper execution.
-- At the beginning of your daily training session, after your warm-ups, dedicate 5–6 minutes to honing your skills.
-- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 48 minutes.
+- At the beginning of your daily training session, after your warm-ups, dedicate 5–6 min to honing your skills.
+- Before each main exercise, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
+- All exercises should be performed with an explosive concentric phase and a controlled eccentric phase, without compromising proper execution.
+- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 50 minutes.
 
 ## Warm-ups
 
@@ -17,10 +18,8 @@ Arm Rotation (Outward) | 1 | 30 | —
 Arm Rotation (Inward) | 1 | 30 | —
 Torso Rotation (Clockwise) | 1 | 30 | —
 Torso Rotation (Counter-clockwise) | 1 | 30 | —
-Exercise of the Day | 2 | 1 | 1–2 min
-Exercise of the Day | 1 | 2 | 3–4 min
 
-## Lower Body
+### Lower Body
 
 Warm-up | Sets | Reps | Rest
 ---|:---:|:---:|:---:
@@ -30,8 +29,6 @@ Knee Rotation (Clockwise) | 1 | 30 | —
 Knee Rotation (Counter-clockwise) | 1 | 30 | —
 Hip Rotation (Clockwise) | 1 | 30 | —
 Hip Rotation (Counter-clockwise) | 1 | 30 | —
-Exercise of the Day | 2 | 1 | 1–2 min
-Exercise of the Day | 1 | 2 | 3–4 min
 
 ## Week 1
 
