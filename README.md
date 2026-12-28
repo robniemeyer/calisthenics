@@ -31,9 +31,10 @@ Hip Rotation (Left) | 1 | 30
 
 ## Week 1
 
-- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Before the exercise**, perform 2 controlled sets of only 1 rep, with 1–2 min rest, followed by 1 additional explosive set of 2 reps, with 3–4 min rest.
-- **For the exercise**, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **Skill:** Perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After Ramp-up I, perform only 1 explosive set of 2 reps, with 3–4 min rest.
+- **Exercise:** After Ramp-up II, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -47,9 +48,10 @@ Day | Skill | Exercise
 
 ## Week 2
 
-- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Before the exercise**, perform 2 controlled sets of only 1 rep, with 1–2 min rest, followed by 1 additional explosive set of 2 reps, with 3–4 min rest.
-- **For the exercise**, perform 5 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **Skill:** Perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After Ramp-up I, perform only 1 explosive set of 2 reps, with 3–4 min rest.
+- **Exercise:** After Ramp-up II, perform 5 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -63,9 +65,10 @@ Day | Skill | Exercise
 
 ## Week 3
 
-- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Before the exercise**, perform 2 controlled sets of only 1 rep, with 1–2 min rest, followed by 1 additional explosive set of 2 reps, with 3–4 min rest.
-- **For the exercise**, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **Skill:** Perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After Ramp-up I, perform only 1 explosive set of 2 reps, with 3–4 min rest.
+- **Exercise:** After Ramp-up II, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -79,9 +82,10 @@ Day | Skill | Exercise
 
 ## Week 4
 
-- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Before the exercise**, perform 2 controlled sets of only 1 rep, with 1–2 min rest, followed by 1 additional controlled set of 2 reps, with 3–4 min rest.
-- **For the exercise**, perform only 1 controlled set at 1–2 RIR.
+- **Skill:** Perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After Ramp-up I, perform only 1 controlled set of 2 reps, with 3–4 min rest.
+- **Exercise:** After Ramp-up II, perform only 1 controlled set at 1–2 RIR.
 
 Day | Skill | Exercise
 :---:|---|---
