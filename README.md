@@ -1,6 +1,6 @@
 # Minimalist Calisthenics Workout
 
-> A 28-day training program that always begins the day after the night of the New Moon.
+> *A 28-day training program that always begins the day after the night of the New Moon.*
 
 - **A daily session**—which includes warm-ups, skill practice, and an exercise—lasts up to 50 min.
 - **All exercises** should be performed with a controlled eccentric phase, without compromising proper execution.
@@ -41,10 +41,10 @@ Day | Skill | Exercise
 **6** | Handstand | Pike Push-up
 **7** | Jump Rope | Nordic Hamstring Curl
 
-- **Skill:** After Warm-ups, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
-- **Ramp-up II:** After Ramp-up I, perform only 1 explosive set of 2 reps, with 3–4 min rest.
-- **Exercise:** After Ramp-up II, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **Skill:** After *Warm-ups*, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After *Skill*, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After *Ramp-up I*, perform only 1 explosive set of 2 reps, with 3–4 min rest.
+- **Exercise:** After *Ramp-up II*, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 ## Week 2
 
@@ -58,10 +58,10 @@ Day | Skill | Exercise
 **13** | Handstand | Pike Push-up
 **14** | Jump Rope | Nordic Hamstring Curl
 
-- **Skill:** After Warm-ups, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
-- **Ramp-up II:** After Ramp-up I, perform only 1 explosive set of 2 reps, with 3–4 min rest.
-- **Exercise:** After Ramp-up II, perform 5 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **Skill:** After *Warm-ups*, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After *Skill*, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After *Ramp-up I*, perform only 1 explosive set of 2 reps, with 3–4 min rest.
+- **Exercise:** After *Ramp-up II*, perform 5 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 ## Week 3
 
@@ -75,10 +75,10 @@ Day | Skill | Exercise
 **20** | Handstand | Pike Push-up
 **21** | Jump Rope | Nordic Hamstring Curl
 
-- **Skill:** After Warm-ups, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
-- **Ramp-up II:** After Ramp-up I, perform only 1 explosive set of 2 reps, with 3–4 min rest.
-- **Exercise:** After Ramp-up II, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **Skill:** After *Warm-ups*, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After *Skill*, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After *Ramp-up I*, perform only 1 explosive set of 2 reps, with 3–4 min rest.
+- **Exercise:** After *Ramp-up II*, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 ## Week 4
 
@@ -92,7 +92,7 @@ Day | Skill | Exercise
 **27** | Handstand | Pike Push-up
 **28** | Jump Rope | Nordic Hamstring Curl
 
-- **Skill:** After Warm-ups, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- **Ramp-up I:** After Skill, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
-- **Ramp-up II:** After Ramp-up I, perform only 1 controlled set of 2 reps, with 3–4 min rest.
-- **Exercise:** After Ramp-up II, perform only 1 controlled set at 1–2 RIR.
+- **Skill:** After *Warm-ups*, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Ramp-up I:** After *Skill*, perform 2 controlled sets of only 1 rep, with 1–2 min rest.
+- **Ramp-up II:** After *Ramp-up I*, perform only 1 controlled set of 2 reps, with 3–4 min rest.
+- **Exercise:** After *Ramp-up II*, perform only 1 controlled set at 1–2 RIR.
