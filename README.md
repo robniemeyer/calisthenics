@@ -7,20 +7,29 @@
 
 ## Warm-ups
 
+### Upper Body
+
 Warm-up | Sets | Reps | Rest
----|:---:|:---:|:---: 
-Arm Rotation (Outward) | 1 | 30 | —
-Arm Rotation (Inward) | 1 | 30 | —
+---|:---:|:---:|:---:
 Wrist Rotation (Outward) | 1 | 30 | —
 Wrist Rotation (Inward) | 1 | 30 | —
+Arm Rotation (Outward) | 1 | 30 | —
+Arm Rotation (Inward) | 1 | 30 | —
 Torso Rotation (Clockwise) | 1 | 30 | —
 Torso Rotation (Counter-clockwise) | 1 | 30 | —
-Hip Rotation (Clockwise) | 1 | 30 | —
-Hip Rotation (Counter-clockwise) | 1 | 30 | —
-Knee Rotation (Clockwise) | 1 | 30 | —
-Knee Rotation (Counter-clockwise) | 1 | 30 | —
+Exercise of the Day | 2 | 1 | 1–2 min
+Exercise of the Day | 1 | 2 | 3–4 min
+
+## Lower Body
+
+Warm-up | Sets | Reps | Rest
+---|:---:|:---:|:---:
 Ankle Rotation (Outward) | 1 | 30 | —
 Ankle Rotation (Inward) | 1 | 30 | —
+Knee Rotation (Clockwise) | 1 | 30 | —
+Knee Rotation (Counter-clockwise) | 1 | 30 | —
+Hip Rotation (Clockwise) | 1 | 30 | —
+Hip Rotation (Counter-clockwise) | 1 | 30 | —
 Exercise of the Day | 2 | 1 | 1–2 min
 Exercise of the Day | 1 | 2 | 3–4 min
 
@@ -28,7 +37,7 @@ Exercise of the Day | 1 | 2 | 3–4 min
 
 Day | Skill | Exercise | Sets | Reps | Rest
 :---:|---|---|:---:|:---:|:---:
-**1** | Rest | — | — | — | —
+**1** | — | Rest | — | — | —
 **2** | Beat Swing | Inverted Row | 3 | 1–2 RIR | 5–6 min
 **3** | Handstand | Dip | 3 | 1–2 RIR | 5–6 min
 **4** | Jump Rope | Pistol Squat | 3 | 1–2 RIR | 5–6 min
@@ -40,7 +49,7 @@ Day | Skill | Exercise | Sets | Reps | Rest
 
 Day | Skill | Exercise | Sets | Reps | Rest
 :---:|---|---|:---:|:---:|:---:
-**8** | Rest | — | — | — | —
+**8** | — | Rest | — | — | —
 **9** | Beat Swing | Inverted Row | 5 | 1–2 RIR | 5–6 min
 **10** | Handstand | Dip | 5 | 1–2 RIR | 5–6 min
 **11** | Jump Rope | Pistol Squat | 5 | 1–2 RIR | 5–6 min
@@ -52,7 +61,7 @@ Day | Skill | Exercise | Sets | Reps | Rest
 
 Day | Skill | Exercise | Sets | Reps | Rest
 :---:|---|---|:---:|:---:|:---:
-**15** | Rest | — | — | — | —
+**15** | — | Rest | — | — | —
 **16** | Beat Swing | Inverted Row | 3 | 1–2 RIR | 5–6 min
 **17** | Handstand | Dip | 3 | 1–2 RIR | 5–6 min
 **18** | Jump Rope | Pistol Squat | 3 | 1–2 RIR | 5–6 min
@@ -64,7 +73,7 @@ Day | Skill | Exercise | Sets | Reps | Rest
 
 Day | Skill | Exercise | Sets | Reps | Rest
 :---:|---|---|:---:|:---:|:---:
-**22** | Rest | — | — | — | —
+**22** | — | Rest | — | — | —
 **23** | Beat Swing | Inverted Row | 1 | 1–2 RIR | —
 **24** | Handstand | Dip | 1 | 1–2 RIR | —
 **25** | Jump Rope | Pistol Squat | 1 | 1–2 RIR | —
