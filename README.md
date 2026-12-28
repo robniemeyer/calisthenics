@@ -49,7 +49,7 @@ Day | Goal | Sets | Reps | Rest
 :---:|---|:---:|:---:|:---:
 **15** | Rest | — | — | —
 **16** | Inverted Row | 3 | 1–2 RIR | 5–6 min
-**17** | Dip | 3 | 1–2 RIR | 1–2 min
+**17** | Dip | 3 | 1–2 RIR | 5–6 min
 **18** | Pistol Squat | 3 | 1–2 RIR | 5–6 min
 **19** | Pull-up | 3 | 1–2 RIR | 5–6 min
 **20** | Pike Push-up | 3 | 1–2 RIR | 5–6 min
