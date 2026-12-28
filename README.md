@@ -2,8 +2,8 @@
 
 > A 28-day training program that always begins the day after the night of the New Moon.
 
-- **All exercises** should be performed with a controlled eccentric phase, without compromising proper execution.
 - **A daily session**—which includes warm-ups, skill practice, and the main exercise—lasts up to 50 min.
+- **All exercises** should be performed with a controlled eccentric phase, without compromising proper execution.
 
 ## Warm-ups
 
