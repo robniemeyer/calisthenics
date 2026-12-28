@@ -2,9 +2,8 @@
 
 > A 28-day training program that always begins the day after the night of the New Moon.
 
-- Before each exercise, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
-- All exercises should be performed with a controlled eccentric phase, without compromising proper execution.
-- A daily session—which includes warm-ups, skill practice, and the main exercise—lasts up to 50 min.
+- **All exercises** should be performed with a controlled eccentric phase, without compromising proper execution.
+- **A daily session**—which includes warm-ups, skill practice, and the main exercise—lasts up to 50 min.
 
 ## Warm-ups
 
@@ -32,8 +31,9 @@ Hip Rotation (Left) | 1 | 30
 
 ## Week 1
 
-- For the **skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- For the **exercise**, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Before the exercise**, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
+- **For the exercise**, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -47,8 +47,9 @@ Day | Skill | Exercise
 
 ## Week 2
 
-- For the **skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- For the **exercise**, perform 5 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Before the exercise**, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
+- **For the exercise**, perform 5 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -62,8 +63,9 @@ Day | Skill | Exercise
 
 ## Week 3
 
-- For the **skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- For the **exercise**, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
+- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Before the exercise**, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
+- **For the exercise**, perform 3 explosive sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -77,8 +79,9 @@ Day | Skill | Exercise
 
 ## Week 4
 
-- For the **skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
-- For the **exercise**, perform only 1 controlled set at 1–2 RIR.
+- **For the skill**, perform a 5–6 min EMOM (30 s low-intensity practice and 30 s rest).
+- **Before the exercise**, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 controlled set of 2 reps, with 3–4 min rest.
+- **For the exercise**, perform only 1 controlled set at 1–2 RIR.
 
 Day | Skill | Exercise
 :---:|---|---
