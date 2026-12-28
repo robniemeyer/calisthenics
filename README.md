@@ -4,31 +4,31 @@
 - At the beginning of your daily training session, after your warm-ups, dedicate 5–6 min to honing your skills.
 - Before each main exercise, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
 - All exercises should be performed with an explosive concentric phase and a controlled eccentric phase, without compromising proper execution.
-- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 50 min.
+- A daily session—which includes warm-ups, skill practice, and the main exercise—lasts up to 50 min.
 
 ## Warm-ups
 
 ### Upper Body
 
-Warm-up | Sets | Reps | Rest
----|:---:|:---:|:---:
-Wrist Rotation (Outward) | 1 | 30 | —
-Wrist Rotation (Inward) | 1 | 30 | —
-Arm Rotation (Outward) | 1 | 30 | —
-Arm Rotation (Inward) | 1 | 30 | —
-Torso Rotation (Clockwise) | 1 | 30 | —
-Torso Rotation (Counter-clockwise) | 1 | 30 | —
+Warm-up | Sets | Reps
+---|:---:|:---:
+Wrist Rotation (Out) | 1 | 30
+Wrist Rotation (In) | 1 | 30
+Arm Rotation (Out) | 1 | 30
+Arm Rotation (In) | 1 | 30
+Trunk Rotation (Right) | 1 | 30
+Trunk Rotation (Left) | 1 | 30
 
 ### Lower Body
 
-Warm-up | Sets | Reps | Rest
----|:---:|:---:|:---:
-Ankle Rotation (Outward) | 1 | 30 | —
-Ankle Rotation (Inward) | 1 | 30 | —
-Knee Rotation (Clockwise) | 1 | 30 | —
-Knee Rotation (Counter-clockwise) | 1 | 30 | —
-Hip Rotation (Clockwise) | 1 | 30 | —
-Hip Rotation (Counter-clockwise) | 1 | 30 | —
+Warm-up | Sets | Reps
+---|:---:|:---:
+Ankle Rotation (Out) | 1 | 30
+Ankle Rotation (In) | 1 | 30
+Knee Rotation (Right) | 1 | 30
+Knee Rotation (Left) | 1 | 30
+Hip Rotation (Right) | 1 | 30
+Hip Rotation (Left) | 1 | 30
 
 ## Week 1
 
