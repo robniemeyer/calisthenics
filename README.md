@@ -3,9 +3,24 @@
 - The program always restarts on the day following the night of the New Moon.
 - At the end of your daily workout, dedicate 10–12 minutes to improving your handstand.
 
+## Warm-ups
+
+Goal | Sets | Reps | Rest
+---|---|---
+**Arm rotation (clockwise)** | 1 | 30 | —
+**Arm rotation (counter-clockwise)** | 1 | 30 | —
+**Wrist rotation (clockwise)** | 1 | 30 | —
+**Wrist rotation (counter-clockwise)** | 1 | 30 | —
+**Torso rotation (clockwise)** | 1 | 30 | —
+**Torso rotation (counter-clockwise)** | 1 | 30 | —
+**Hip rotation (clockwise)** | 1 | 30 | —
+**Hip rotation (counter-clockwise)** | 1 | 30 | —
+**Exercise of the day** | 2 | 1 | 1–2 min
+**Exercise of the day** | 1 | 2 | 3–4 min
+
 ## Week 1
 
-Day | Goal | Sets | Reps | Rest
+# | Goal | Sets | Reps | Rest
 :---:|---|:---:|:---:|:---:
 **1** | Rest | — | — | —
 **2** | Inverted Row | 3 | 1 RIR | 5–6 min
