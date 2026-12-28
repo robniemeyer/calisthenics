@@ -2,6 +2,7 @@
 
 - The program always restarts on the day following the night of the New Moon.
 - At the end of your daily workout, dedicate 10–12 minutes to improving your handstand.
+- Each daily session, including handstand practice, lasts 30–40 minutes.
 
 ## Warm-ups
 
