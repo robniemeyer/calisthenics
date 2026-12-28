@@ -32,7 +32,7 @@ Hip Rotation (Left) | 1 | 30
 
 ## Week 1
 
-- For the main exercise, perform 3 sets at 1–2 RIR, with 5–6 min rest.
+For the main exercise, perform 3 sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -46,7 +46,7 @@ Day | Skill | Exercise
 
 ## Week 2
 
-- For the main exercise, perform 5 sets at 1–2 RIR, with 5–6 min rest.
+For the main exercise, perform 5 sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -60,7 +60,7 @@ Day | Skill | Exercise
 
 ## Week 3
 
-- For the main exercise, perform 3 sets at 1–2 RIR, with 5–6 min rest.
+For the main exercise, perform 3 sets at 1–2 RIR, with 5–6 min rest.
 
 Day | Skill | Exercise
 :---:|---|---
@@ -74,7 +74,7 @@ Day | Skill | Exercise
 
 ## Week 4
 
-- For the main exercise, perform only 1 set at 1–2 RIR.
+For the main exercise, perform only 1 set at 1–2 RIR.
 
 Day | Skill | Exercise
 :---:|---|---
