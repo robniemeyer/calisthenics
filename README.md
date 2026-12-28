@@ -8,10 +8,10 @@
 
 Goal | Sets | Reps | Rest
 ---|:---:|:---:|:---:
-Arm Rotation (Clockwise) | 1 | 30 | —
-Arm Rotation (Counter-clockwise) | 1 | 30 | —
-Wrist Rotation (Clockwise) | 1 | 30 | —
-Wrist Rotation (Counter-clockwise) | 1 | 30 | —
+Arm Rotation (Outward) | 1 | 30 | —
+Arm Rotation (Inward) | 1 | 30 | —
+Wrist Rotation (Outward) | 1 | 30 | —
+Wrist Rotation (Inward) | 1 | 30 | —
 Torso Rotation (Clockwise) | 1 | 30 | —
 Torso Rotation (Counter-clockwise) | 1 | 30 | —
 Hip Rotation (Clockwise) | 1 | 30 | —
