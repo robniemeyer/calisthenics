@@ -1,3 +1,10 @@
+---
+title: Minimalist Calisthenics Workout
+description: A 28-day intermediate training program that always begins the day after the night of the New Moon.
+author: Rob Niemeyer
+date: 2026-12-28
+---
+
 # Minimalist Calisthenics Workout
 
 > *A 28-day intermediate training program that always begins the day after the night of the New Moon.*
