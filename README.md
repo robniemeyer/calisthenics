@@ -4,7 +4,7 @@
 - At the beginning of your daily training session, after your warm-ups, dedicate 5–6 min to honing your skills.
 - Before each main exercise, perform 2 controlled sets of 1 rep, with 1–2 min rest, followed by 1 explosive set of 2 reps, with 3–4 min rest.
 - All exercises should be performed with an explosive concentric phase and a controlled eccentric phase, without compromising proper execution.
-- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 50 minutes.
+- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 50 min.
 
 ## Warm-ups
 
