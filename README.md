@@ -6,7 +6,7 @@
 ## Warm-ups
 
 Goal | Sets | Reps | Rest
----|---|---
+---|:---:|:---:|:---:
 **Arm rotation (clockwise)** | 1 | 30 | —
 **Arm rotation (counter-clockwise)** | 1 | 30 | —
 **Wrist rotation (clockwise)** | 1 | 30 | —
