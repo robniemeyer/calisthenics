@@ -2,7 +2,7 @@
 
 - A 28-day training program that always begins the day after the night of the New Moon.
 - At the end of your daily workout, dedicate 10–12 minutes to improving your handstand.
-- A daily session, including warm-ups and handstand practice, lasts 30–45 minutes.
+- A daily session, including warm-ups and handstand practice, lasts up to 45 minutes.
 
 ## Warm-ups
 
