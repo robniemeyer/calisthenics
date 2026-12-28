@@ -1,6 +1,6 @@
 # Minimalist Calisthenics Workout
 
-> *A 28-day training program that always begins the day after the night of the New Moon.*
+> *A 28-day training program for beginners that always begins the day after the night of the New Moon.*
 
 - **A daily session**—which includes warm-ups, skill practice, and an exercise—lasts up to 50 min.
 - **All exercise sets** should be performed with a controlled eccentric phase, without compromising proper execution.
