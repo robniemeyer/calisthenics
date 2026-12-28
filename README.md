@@ -7,7 +7,7 @@
 
 ## Warm-ups
 
-Goal | Sets | Reps | Rest
+Warm-up | Sets | Reps | Rest
 ---|:---:|:---:|:---:
 Arm Rotation (Outward) | 1 | 30 | —
 Arm Rotation (Inward) | 1 | 30 | —
@@ -22,7 +22,7 @@ Exercise of the Day | 1 | 2 | 3–4 min
 
 ## Week 1
 
-Day | Goal | Sets | Reps | Rest | Skill
+Day | Exercise | Sets | Reps | Rest | Skill
 :---:|---|:---:|:---:|:---:|---
 **1** | Rest | — | — | — | —
 **2** | Inverted Row | 3 | 1–2 RIR | 5–6 min | Bar Kip
@@ -34,7 +34,7 @@ Day | Goal | Sets | Reps | Rest | Skill
 
 ## Week 2
 
-Day | Goal | Sets | Reps | Rest | Skill
+Day | Exercise | Sets | Reps | Rest | Skill
 :---:|---|:---:|:---:|:---:|---
 **8** | Rest | — | — | — | —
 **9** | Inverted Row | 5 | 1–2 RIR | 5–6 min | Bar Kip
@@ -46,7 +46,7 @@ Day | Goal | Sets | Reps | Rest | Skill
 
 ## Week 3
 
-Day | Goal | Sets | Reps | Rest | Skill
+Day | Exercise | Sets | Reps | Rest | Skill
 :---:|---|:---:|:---:|:---:|---
 **15** | Rest | — | — | — | —
 **16** | Inverted Row | 3 | 1–2 RIR | 5–6 min | Bar Kip
@@ -58,7 +58,7 @@ Day | Goal | Sets | Reps | Rest | Skill
 
 ## Week 4
 
-Day | Goal | Sets | Reps | Rest | Skill
+Day | Exercise | Sets | Reps | Rest | Skill
 :---:|---|:---:|:---:|:---:|---
 **22** | Rest | — | — | — | —
 **23** | Inverted Row | 1 | 1–2 RIR | 5–6 min | Bar Kip
