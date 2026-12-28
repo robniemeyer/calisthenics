@@ -3,7 +3,7 @@
 - A 28-day training program that always begins the day after the night of the New Moon.
 - All exercises must be performed at maximum concentric speed with a controlled eccentric, without compromising proper execution.
 - At the beginning of your daily training session, after your warm-ups, dedicate 5–6 minutes to honing your skills.
-- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 60 minutes.
+- A daily session—which includes warm-ups, a skills practice, and the main exercise—lasts up to 48 minutes.
 
 ## Warm-ups
 
